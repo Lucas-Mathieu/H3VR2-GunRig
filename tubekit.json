@@ -1,0 +1,19 @@
+{
+  "guid": "gunrig.retubed",
+  "name": "Gun Rig",
+  "version": "1.0.0",
+  "author": "Lucas-Mathieu",
+  "namespace": "Lucas_Mathieu",
+  "description": "For physical gun stocks: the trigger hand alone holds long guns, one calibration lines up the sights of every rifle, and the virtual stock is off.",
+  "retubed": "C:\\RETUBED",
+  "tubekit": "1.4.0",
+  "assembly": "GunRig",
+  "package": {
+    "name": "Gun_Rig",
+    "files": ["README.md", "LICENSE"]
+  },
+  "bundles": [],
+  "items": null,
+  "retubedVersion": "0.3.4",
+  "website": "https://github.com/Lucas-Mathieu/H3VR2-GunRig"
+}
