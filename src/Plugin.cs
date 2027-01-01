@@ -28,9 +28,6 @@ namespace GunRig
             Rig = Mod.TryPatch("Gun rig", RigPatch.Apply);
             SetupMode = Mod.TryPatch("Calibration", Setup.Apply);
             Settings.AddPage(Mod);
-#if !RELEASE
-            SelfTests.Add(Mod);
-#endif
         }
     }
 

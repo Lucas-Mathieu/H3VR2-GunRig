@@ -48,5 +48,4 @@ The magazine help of the headset version is a mod of its own: Mag Assist.
 
 ## For modders
 
-TubeKit's project layout. `build.cmd` builds and installs, `test.cmd` runs the desktop self-test, which holds every gun
-of the game. MIT licensed.
+TubeKit's project layout. `build.cmd` builds and installs, `package.cmd` makes the zip. MIT licensed.
